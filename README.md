@@ -1,8 +1,8 @@
 # Emmanuel Oti Nani
 
-Independent researcher in Springfield, Missouri. I build open datasets and studies on rural road safety, transportation data, and housing affordability.
+Independent researcher in urban and regional planning, based in Springfield, Missouri. I use open data to study land use, housing, transportation safety, and infrastructure across cities, small towns, and rural America.
 
-**ORCID:** [0009-0009-4175-8962](https://orcid.org/0009-0009-4175-8962) · **Email:** en289s@missouristate.edu
+**ORCID:** [0009-0009-4175-8962](https://orcid.org/0009-0009-4175-8962) · **Email:** en289s@missouristate.edu · **Alternative email:** otiemmanuelnani@gmail.com
 
 ## Research projects
 
